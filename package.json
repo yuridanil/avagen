@@ -1,0 +1,16 @@
+{
+  "name": "avagen",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "notes_server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "canvas": "^3.2.1",
+    "fs": "^0.0.1-security"
+  }
+}
